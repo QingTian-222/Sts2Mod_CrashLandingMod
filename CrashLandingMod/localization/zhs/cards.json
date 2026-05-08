@@ -1,0 +1,4 @@
+{
+	"CRASHLANDINGMOD-TEST_CRASH_LANDING.title": "我迫降",
+	"CRASHLANDINGMOD-TEST_CRASH_LANDING.description": "对所有敌人造成{Damage:diff()}点伤害。\n用[jitter][red]随[/red][green]机[/green][blue]牌[/blue][/jitter]填满你的[gold]手牌[/gold]。"
+}

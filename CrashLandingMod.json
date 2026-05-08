@@ -1,0 +1,11 @@
+{
+  "id": "CrashLandingMod",
+  "name": "我迫降",
+  "author": "QingTian",
+  "description": "我迫降！",
+  "version": "v1.0.0",
+  "has_pck": true,
+  "has_dll": true, // 将 has_dll 设置为 true
+  "dependencies": ["BaseLib"],
+  "affects_gameplay": true
+}
